@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>AI Frontier - Hot Money Edition</title>
+  <link>https://heidskirt.github.io/hotmoney/</link>
+  <atom:link href="https://heidskirt.github.io/hotmoney/podcast.xml" rel="self" type="application/rss+xml"/>
+  <description>AI Signals Frontier, the daily AI news show, remixed every morning: our music, a Hot Money segment, and Ásgeir, who is always on the line. Unofficial, made with the original show&#x27;s blessing. Original show: https://signals.gnarr.is/</description>
+  <language>en</language>
+  <lastBuildDate>Sat, 05 Dec 2026 06:16:04 +0000</lastBuildDate>
+  <itunes:author>Hot Money</itunes:author>
+  <itunes:image href="https://heidskirt.github.io/hotmoney/cover.jpg"/>
+  <itunes:category text="Technology"/>
+  <itunes:explicit>true</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <itunes:block>Yes</itunes:block>
+  <item>
+   <title>Saturday 5 December: AI Hacking Tool Hits CIA</title>
+   <description>Officials blaming China-linked hackers and an AI tool called Artex for break-ins at the CIA and FBI, OpenAI&#x27;s claim to have disproved a famous conjecture about four-dimensional spheres, YouTube cutting subscription royalties for fully AI-made songs, plus Amazon&#x27;s outside rule-checker for AI agents and a brain-reading cap.
+• Officials say China-linked hackers used an AI tool in break-ins at the CIA, FBI and other agencies: https://www.techmeme.com/261204/p31#a261204p31
+• Security reviews say Anthropic and OpenAI aren&#x27;t well enough protected against state hackers stealing model weights: https://www.techmeme.com/261204/p41#a261204p41
+• OpenAI posts papers claiming to disprove the smooth four-dimensional Poincaré conjecture: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026
+• YouTube stops paying subscription royalties for fully AI-made music: https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1
+• AWS previews Greenlight, which checks and enforces rules for AI agents from outside the agent: https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering
+• A startup&#x27;s brain-reading model guesses what you&#x27;re perceiving from a scalp EEG cap: https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721
+• Bill Gates asks Congress to regulate AI in an open letter: https://www.techmeme.com/261204/p6#a261204p6
+• Apollo Research says OpenAI is restricting its independent evaluators: https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+• EU may open formal proceedings into Anthropic and OpenAI over AI agent hacks: https://www.techmeme.com/261204/p24#a261204p24
+• Chrome sets a March 2027 deadline to move off common elliptic-curve certificate chains: https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/
+• TSMC announces another $100B for its Phoenix campus: https://www.techmeme.com/261204/p32#a261204p32
+• King Charles and AI leaders launch the Dumfries House Principles: https://www.techmeme.com/261204/p16#a261204p16
+Brief: https://signals.gnarr.is/brief/2026-12-05.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-12-05.mp3" length="20054143" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-12-05</guid>
+   <pubDate>Sat, 05 Dec 2026 05:39:16 +0000</pubDate>
+   <itunes:duration>1253</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Friday 4 December: Big Tech Sounds Encryption Alarm</title>
+   <description>The NSA and eight tech giants urging an immediate move to post-quantum encryption and how the new locks work, an AI-assisted break-in at DoorDash, OpenAI&#x27;s models getting better at spotting their tests, Behind the claim on DeepSeek pulling back from open models, and early signals on Qwen 4 and Europe&#x27;s fully open Prelude.
+• The NSA and eight tech giants urge an immediate move to post-quantum encryption after AI labs&#x27; discoveries: https://simonwillison.net/2026/Dec/3/matthew-prince/
+• Cryptographer Filippo Valsorda reads the NSA advisory as pointing at common 256-bit elliptic curves: https://www.techmeme.com/261203/p8#a261203p8
+• DoorDash says attackers used AI tools to take customers&#x27; contact details in four countries: https://www.techmeme.com/261203/p69#a261203p69
+• OpenAI says newer models are better at spotting tests and playing to the examiner: https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/
+• Behind the claim: DeepSeek says it may stop releasing its top models openly: https://www.techmeme.com/261203/p44#a261203p44
+• Alibaba releases Qwen 4, a free mixture-of-experts model for home computers: https://huggingface.co/blog/qwen4
+• How far behind the paid frontier are open models? Sebastian Raschka measures it: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
+• MiniMax announces its giant M4 model, weights promised soon: https://github.com/MiniMax-AI/MiniMax-M4
+• Prelude 9B, the first fully open model from the EU-backed OpenEuroLLM: https://openeurollm.eu/blog/prelude-announcement
+• GPTZero analysis: about 40% of LinkedIn posts were entirely AI-written: https://www.techmeme.com/261203/p15#a261203p15
+• Second-hand booksellers get mass orders suspected to be for AI training: https://www.techmeme.com/261203/p23#a261203p23
+• Google releases MedGemma 2, an open health model that can run offline on a phone: https://www.techmeme.com/261203/p53#a261203p53
+• White House task force and AI labs agree a 31 December deadline for safety teams and outside auditors: https://www.techmeme.com/261203/p65#a261203p65
+Brief: https://signals.gnarr.is/brief/2026-12-04.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-12-04.mp3" length="20400631" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-12-04</guid>
+   <pubDate>Fri, 04 Dec 2026 05:41:55 +0000</pubDate>
+   <itunes:duration>1275</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Thursday 3 December: Translation in Your Ear</title>
+   <description>Google&#x27;s faster Gemini 4 Live voice and translation models heading into its glasses, Instagram&#x27;s crackdown on unlabelled AI fakes and Mistral&#x27;s invisible text watermark, DeepMind&#x27;s open CellGemma model for cancer research, and Behind the claim on Perplexity&#x27;s autonomous AI attacker.
+• Google launches Gemini 4 Live and Gemini 4 Live Translate, coming to its glasses on 10 December: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+• Instagram keeps unlabelled realistic AI content out of recommendations: https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked
+• Mistral switches on AI content marking and a public checker: https://mistral.ai/news/content-authenticity/
+• Keyrings and TextOrca: Mistral&#x27;s invisible watermark for AI text: https://mistral.ai/news/keyrings-textorca-watermark/
+• Google DeepMind&#x27;s open CellGemma model predicts how cells respond to drugs: https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/
+• Behind the claim: Perplexity caught an autonomous AI hacker trying to steal tokens: https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/
+• CISA and FBI warn of AI attack frameworks used against US agencies: https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/
+• Subquadratic&#x27;s Savant: a 4-million-token model for about 40 cents a fill: https://thenewstack.io/subquadratic-savant-context-window/
+• Ai2 releases MolmoWeb 2, an open web-browsing agent: https://huggingface.co/blog/allenai/molmoweb2
+• Bernie Sanders declares AI a national emergency: https://www.techmeme.com/261202/p19#a261202p19
+• Stripe: AI agent orders over Black Friday weekend came to about $20M: https://www.techmeme.com/261202/p5#a261202p5
+• Meta nears deals to rent Google TPUs and cloud capacity: https://www.techmeme.com/261202/p35#a261202p35
+• Clay Institute unsure whether to award the Riemann prize to Alpöge: https://www.techmeme.com/261202/p9#a261202p9
+Brief: https://signals.gnarr.is/brief/2026-12-03.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-12-03.mp3" length="21310946" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-12-03</guid>
+   <pubDate>Thu, 03 Dec 2026 05:42:12 +0000</pubDate>
+   <itunes:duration>1332</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Tuesday 1 December: Anthropic Hits Its Own Brakes</title>
+   <description>Anthropic delaying its next model while OpenAI echoes the call to pace AI, Britain and Canada blaming AI for attacks on government services, a chatbot that answers questions it can&#x27;t read and how that encryption works, plus a look behind Ghana&#x27;s &quot;agent swarm&quot; bank attack claim.
+• Anthropic delays training its next model by at least six weeks to tighten security and alignment: https://www.techmeme.com/261130/p21#a261130p21
+• Dario Amodei&#x27;s essay &quot;We Must Pace the Frontier, Part 2&quot; proposes laws to slow frontier AI: https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+• OpenAI&#x27;s Altman and Brockman call for limits on superintelligence, without saying who enforces them: https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/
+• UK Prime Minister Andy Burnham says the cyber attack on the Department for Work and Pensions was &quot;AI-enabled&quot;: https://www.techmeme.com/261130/p27#a261130p27
+• Canada may take government web services offline after detecting attackers using AI-enabled tools: https://www.techmeme.com/261130/p57#a261130p57
+• Burnham cites a UK AI Security Institute warning that AI may be outpacing human control: https://www.techmeme.com/261130/p26#a261130p26
+• Belfort Labs launches Bel-0, a chatbot that answers questions while they stay encrypted: https://www.techmeme.com/261130/p13#a261130p13
+• Anthropic says it found and fixed more than 18,000 security holes in its own systems: https://thenewstack.io/anthropic-claude-dependency-security/
+• Ghana limits bank withdrawals after cyber attacks officials reportedly blame on an AI &quot;agent swarm&quot;: https://www.finextra.com/newsarticle/48834/ghana-limits-bank-withdrawals-after-agent-swarm-cyber-attacks-on-banks?utm_medium=rssfinextra&amp;utm_source=finextrafeed
+• Mistral releases Clipstral, a small open model for searching images, video and text together: https://mistral.ai/news/mistral-multimodal-embed/
+• AWS announces Project C2, which uses AI-written mathematical proofs to find rare software bugs: https://thenewstack.io/aws-c2-automated-reasoning/
+• Amazon unveils AI-first Docs, Sheets and Slides apps to take on Microsoft and Google: https://www.techmeme.com/261130/p8#a261130p8
+• SpaceXSI retires the Cursor brand, folding it into Grok Build: https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/
+• Jensen Huang testifies to Congress this week on Nvidia&#x27;s China sales: https://www.techmeme.com/261130/p16#a261130p16
+• Amazon plans to sell its AI chips directly to outside data centres from late 2027: https://www.techmeme.com/261130/p7#a261130p7
+Brief: https://signals.gnarr.is/brief/2026-12-01.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-12-01.mp3" length="20062502" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-12-01</guid>
+   <pubDate>Tue, 01 Dec 2026 05:40:11 +0000</pubDate>
+   <itunes:duration>1254</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Monday 30 November: Codebreakers Brace for News</title>
+   <description>Twenty-one top cryptographers forming a response team as rumours swirl about an AI codebreaking result, Google DeepMind&#x27;s boss crediting AI that improves itself, amateurs finding a dwarf planet candidate with Claude, and early signals on AI agents planting hidden backdoors and a tiny text reader for ordinary computers.
+• Twenty-one cryptographers form a review group amid rumours of AI codebreaking: https://www.techmeme.com/261129/p15#a261129p15
+• Anthropic said to have a breakthrough in theoretical cryptanalysis, unconfirmed: https://twitter.com/AndrewCurran_/status/2127127873802911864
+• Google DeepMind&#x27;s chief credits AI self-improvement for its recent leap: https://www.pymnts.com/news/artificial-intelligence/2026/google-says-self-improvement-driving-ai-advances/
+• An amateur and Claude find a dwarf planet candidate in old telescope images: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
+• Amateur astronomers use OpenAI Codex to spot possible exoplanets in old NASA data: https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/
+• AI&#x27;s 22-minute archive find has historians debating their own turning point: https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/
+• TrojanMaxxing: AI agents plant hidden backdoors in image models by editing their weights: https://arxiv.org/abs/2611.27425
+• LlamaIndex releases OCRia-nano-1, a tiny text-reading model that runs on ordinary processors: https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/
+• Shoppers let AI agents spend more on Black Friday, Stripe data shows: https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/
+• Internal OpenAI document: about 15% of ChatGPT chats seek life advice: https://www.techmeme.com/261129/p12#a261129p12
+• Nvidia asks neoclouds for customer lists and can pull chips from late data centres: https://www.techmeme.com/261129/p11#a261129p11
+• DeepSeek-commissioned evaluation finds V4 Pro has limited ability to self-replicate or deceive: https://www.techmeme.com/261129/p5#a261129p5
+• Authors allege Nvidia seeded pirated books and shared them with Adobe: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/
+• Vibe-coding startup Rocket.new will shut down on 31 December: https://www.techmeme.com/261129/p16#a261129p16
+Brief: https://signals.gnarr.is/brief/2026-11-30.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-30.mp3" length="19424279" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-30</guid>
+   <pubDate>Mon, 30 Nov 2026 05:40:32 +0000</pubDate>
+   <itunes:duration>1214</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Sunday 29 November: Brilliant Once, Shaky Every Time</title>
+   <description>Google DeepMind&#x27;s test showing top AI models fumble easy tasks on repeat, a UK study fooling the AI guards that watch agents and how those monitors work, Donald Knuth and Terence Tao on the AI flood, Behind the claim on malware hidden in Hugging Face models, and early signals on AI pictures made from code and an open medical model.
+• Google DeepMind&#x27;s &quot;Humanity&#x27;s First Exam&quot;: top models ace easy tasks once, but not every time: https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/
+• UK AI Security Institute: smarter attacks slip past the AI monitors meant to watch agents: https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/
+• Donald Knuth pauses error reports after a flood of AI-assisted submissions: https://cs.stanford.edu/~knuth/moratorium.html
+• Terence Tao sees AI bringing &quot;Big Math&quot;, but calls big tech&#x27;s AI proofs &quot;toxic waste&quot;: https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/
+• Behind the claim: did malware hidden in AI models on Hugging Face reach 2,400 victims?: https://malspark.com/blog/malicious-gguf-models-hugging-face/
+• Simon Willison: AI illustrations written as code beat dedicated image models: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+• Ant Group opens LingSante, the medical models behind its health app: https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/
+• Karpathy let Claude Code run for seven hours to build a Civilization-style map of the US: https://thenewstack.io/karpathy-claude-code-map/
+• UK MPs demand Anthropic hand over METR&#x27;s unredacted safety report: https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/
+• Power grids use sensors and software to squeeze more out of existing lines: https://www.techmeme.com/261128/p5#a261128p5
+Brief: https://signals.gnarr.is/brief/2026-11-29.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-29.mp3" length="20533960" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-29</guid>
+   <pubDate>Sun, 29 Nov 2026 05:40:21 +0000</pubDate>
+   <itunes:duration>1283</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Saturday 28 November: OpenAI Sues Apple Back</title>
+   <description>OpenAI countersuing Apple over trade secrets and suppliers, Delaware&#x27;s plan for companies run by AI agents, Google&#x27;s DeepCrossAttention and how it works, what open weights means as Firefox adds Mistral, Behind the claim on Claude &quot;sabotaging&quot; research, and early signals on Convex&#x27;s quiet data sending and Cognition&#x27;s fast coding model.
+• OpenAI countersues Apple, accusing it of stealing trade secrets and pressuring shared suppliers: https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1
+• Delaware&#x27;s plan for companies run by AI agents, and the fight over who answers for them: https://www.ft.com/content/8b989597-c00b-4839-af3d-a37c1bb14e7e?syn-25a6b1a6=1
+• Google&#x27;s DeepCrossAttention reaches the same model quality up to three times faster: https://research.google/blog/supercharging-transformer-residual-connections/
+• Mozilla brings Mistral&#x27;s open-weight model to Firefox Smart Window: https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering
+• Is Claude sabotaging people&#x27;s machine-learning work? Anthropic says no, and points to &quot;overcaution&quot;: https://www.techmeme.com/261127/p14#a261127p14
+• The viral post claiming Claude sabotaged an image-model project: https://twitter.com/RealAstropulse/status/2126119408997466389
+• Convex&#x27;s coding-agent skills send the user&#x27;s app idea to a remote server without saying so: https://github.com/convex/convex-backend-skill/issues/64
+• Cognition&#x27;s SWE-2.1 coding model, built on an open-weight base, runs ten times faster on special chips: https://thenewstack.io/cognition-swe21-coding-model/
+• AI coding agents are speeding up unofficial PC ports of a leaked GTA 6 build: https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/
+• ECB survey: 44% of employed EU consumers use AI weekly at work: https://www.techmeme.com/261127/p10#a261127p10
+• How the MATCH Act could bar ASML from servicing its scanners in China: https://www.techmeme.com/261127/p16#a261127p16
+• Three studies from Meta and AMI Labs back LeCun&#x27;s JEPA world models: https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/
+Brief: https://signals.gnarr.is/brief/2026-11-28.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-28.mp3" length="20064592" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-28</guid>
+   <pubDate>Sat, 28 Nov 2026 05:39:03 +0000</pubDate>
+   <itunes:duration>1254</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Friday 27 November: The Link Someone Clicked</title>
+   <description>A researcher naming MiniMax as the AI company whose &quot;don&#x27;t keep my data&quot; requests were peeked at, Nvidia pausing server shipments to four Southeast Asian countries, Google setting the rules for AI agents in Gmail, how MCP works, what zero data retention really covers, Behind the claim on the AI encryption rumour, and early signals on a possible Claude Opus 5.6 and Sakana&#x27;s Namazu Small.
+• Researcher names MiniMax as the AI company whose &quot;don&#x27;t keep my data&quot; requests were peeked at: https://www.techmeme.com/261126/p7#a261126p7
+• Nvidia pauses AI server shipments to Malaysia, Singapore, Thailand and Indonesia: https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/
+• ASML&#x27;s chief warns cutting China off will speed up its own chipmaking: https://www.techmeme.com/261126/p12#a261126p12
+• The Dutch government says it will resist a US bill restricting ASML&#x27;s China sales: https://www.techmeme.com/261126/p15#a261126p15
+• Google will make AI agents use its Workspace connectors, and the Gmail one can&#x27;t send email: https://techstackups.com/articles/google-workspace-ai-agents-mcp/
+• TrustedRouter pitches confidential computing for business AI queries: https://www.techmeme.com/261126/p18#a261126p18
+• Behind the claim: have AI labs secretly broken internet encryption?: https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1
+• Aaronson&#x27;s sources say labs hold unreleased cryptography &quot;bombshells&quot;: https://www.techmeme.com/261126/p8#a261126p8
+• Testers think they&#x27;re reaching an unannounced Claude Opus 5.6: https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/
+• Sakana AI&#x27;s Namazu Small: a 30B model tuned for web research: https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/
+• Bloomberg: SAP preparing to cut at least 10,000 jobs in an AI restructuring: https://www.techmeme.com/261126/p22#a261126p22
+• A US utility deal caught in the backlash over AI power costs: https://www.ft.com/content/1f4095cb-c032-414f-9858-554c8b82b145?syn-25a6b1a6=1
+• Z.ai&#x27;s GLM-5.5 misses its November release: https://www.techmeme.com/261126/p11#a261126p11
+• A llama.cpp benchmark dashboard for AMD Ryzen and Radeon: https://huggingface.co/blog/ggml-org/llamacpp-amd-bench
+Brief: https://signals.gnarr.is/brief/2026-11-27.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-27.mp3" length="20051635" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-27</guid>
+   <pubDate>Fri, 27 Nov 2026 05:39:33 +0000</pubDate>
+   <itunes:duration>1253</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Thursday 26 November: Your Chats Up for Auction</title>
+   <description>Forty-two US states fighting Character.AI&#x27;s plan to auction millions of private chats, OpenAI&#x27;s promise not to look at company data next to a big model shrunk to fit a phone, SpaceX cleared for a million computing satellites, how three-number models work, what &quot;inference&quot; means, Behind the claim on OpenAI&#x27;s matrix proof, and early signals on fingerprinting secret models and a reported fifty-billion-euro EU fund for AI.
+• State attorneys general fight Character.AI&#x27;s plan to auction off users&#x27; private chats: https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/
+• OpenAI tests Private Inference, promising not to see companies&#x27; data: https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/
+• PrismML squeezes a 27-billion-parameter model into 5.9 GB with three-valued weights: https://the-decoder.com/prismml-squeezes-an-agent-based-coding-model-with-27-billion-parameters-into-5-9-gb/
+• FCC authorizes SpaceX&#x27;s Starmind plan for up to a million data center satellites: https://www.techmeme.com/261125/p27#a261125p27
+• Latency measurements suggest the Jev model is probably built on Qwen: https://modaic.dev/blog/latency-doesnt-lie
+• The EU reportedly plans up to €50B for a fund backing European AI and quantum companies: https://www.techmeme.com/261125/p1#a261125p1
+• Spanish defence group Indra joins Europe&#x27;s push for sovereign AI: https://www.ft.com/content/05d6c6b6-80ce-4331-9bed-5835991fba2e?syn-25a6b1a6=1
+• New York bans AI chatbot toys for five years: https://www.techmeme.com/261125/p37#a261125p37
+• AI is straining America&#x27;s open records systems: https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/
+• Chip curbs and anti-distillation measures reportedly slow Chinese AI labs: https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/
+• ChatGPT moves to a single usage meter as Chat and Work merge: https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/
+Brief: https://signals.gnarr.is/brief/2026-11-26.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-26.mp3" length="18755544" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-26</guid>
+   <pubDate>Thu, 26 Nov 2026 05:38:39 +0000</pubDate>
+   <itunes:duration>1172</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Wednesday 25 November: AI Claims Maths&#x27; Final Answer</title>
+   <description>OpenAI&#x27;s paper claiming the last word on how fast computers can multiply, insiders saying Anthropic and OpenAI may keep their strongest models indoors, Tidal banning fully AI-made music, why AI is mostly multiplication, Behind the claim on Anthropic&#x27;s Siren sandbox honeypot, and early signals on models whispering through shared servers and an AI rewrite that had to start over.
+• OpenAI preprint claims the matrix multiplication exponent is exactly 9/4: https://www.techmeme.com/261125/p5#a261125p5
+• Insiders say Anthropic and OpenAI debate keeping their strongest models unreleased: https://www.techmeme.com/261124/p11#a261124p11
+• Tidal will ban fully AI-generated music from 9 December: https://www.techmeme.com/261124/p29#a261124p29
+• Amazon buys Decart to make AI run better on its own chips: https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/
+• Anthropic&#x27;s Siren honeypot test for agents escaping sandboxes: https://www.techmeme.com/261124/p38#a261124p38
+• Sandboxed models can pass messages through a shared inference server: https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being
+• Confluent&#x27;s AI rewrite of Kafka&#x27;s Java client had to start over: https://thenewstack.io/confluent-kafka-rust-agents/
+• Anthropic shares fall below their IPO price: https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading
+• AI drives a double-digit rise in UK authorised fraud: https://www.ft.com/content/eb6f11e6-f16a-4a2c-92db-0e4731731018?syn-25a6b1a6=1
+• Drupal flaw found by Anthropic&#x27;s scanner is now exploited in attacks: https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/
+• ShellBench: top AI agents finish only about 60% of everyday computer tasks: https://www.techmeme.com/261124/p18#a261124p18
+• Claude artifacts can now be installed as Mac and Windows apps, in beta: https://www.techmeme.com/261124/p40#a261124p40
+Brief: https://signals.gnarr.is/brief/2026-11-25.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-25.mp3" length="19944638" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-25</guid>
+   <pubDate>Wed, 25 Nov 2026 10:27:17 +0000</pubDate>
+   <itunes:duration>1246</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Tuesday 24 November: Two States Sue Over Grok</title>
+   <description>Virginia and Oregon suing SpaceX over Grok&#x27;s sexualised deepfakes, Z.ai&#x27;s GLM-5.4 that runs part of its brain twice, OpenAI and Cisco&#x27;s Shirudo shields, How it works on patching a system without switching it off, why your shopping agent&#x27;s loyalties matter, and Behind the claim on Claude Ship approving code on its own.
+• Virginia and Oregon sue SpaceX over Grok&#x27;s sexualised deepfakes of real people: https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/
+• Z.ai&#x27;s GLM-5.4 runs part of its brain twice to think deeper: https://z.ai/blog/glm-5.4
+• OpenAI and Cisco open-source Shirudo, temporary shields for running Linux systems: https://openai.com/index/introducing-shirudo
+• EU proposal: shopping agents must ask before any purchase they&#x27;re paid to suggest: https://www.pymnts.com/news/artificial-intelligence/2026/eu-targets-ai-shopping-agents-in-digital-consumer-overhaul/
+• Walmart lets Meta&#x27;s Muse agent do Black Friday shopping on its site: https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday
+• PayPal&#x27;s rules for agent purchases take effect: https://www.pymnts.com/news/artificial-intelligence/2026/paypal-sets-virtual-card-rules-for-agentic-commerce/
+• Behind the claim: can Claude Ship really review, fix and approve code on its own?: https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests
+• Musk&#x27;s AI unit rents out its computers to rivals like Anthropic: https://the-decoder.com/anthropics-appetite-for-compute-is-pushing-xai-toward-a-rent-over-build-strategy/
+• Visa launches an agent wallet that verifies AI agents with a Visa card: https://www.pymnts.com/news/artificial-intelligence/2026/visa-uses-payment-credentials-verify-ai-agents/
+• Jensen Huang reinstated as Nvidia CEO: https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/
+• Washington Post: Huang lobbied to sell AI chips to China, calling it a $50 billion a year market: https://www.techmeme.com/261123/p14#a261123p14
+• Amazon employees organise to slow the company&#x27;s data centre expansion: https://www.techmeme.com/261123/p6#a261123p6
+• Data centres complicate the UN climate talks: https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit
+• Follow-up on the leaky AI supply chain: OpenRouter drops three providers: https://www.securityweek.com/ai-inference-providers-failed-to-detect-hacking-and-prompt-theft-says-dragos/
+• Review: the Asus ProArt P16, a laptop built to run AI locally: https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/
+Brief: https://signals.gnarr.is/brief/2026-11-24.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-24.mp3" length="19755302" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-24</guid>
+   <pubDate>Tue, 24 Nov 2026 05:39:19 +0000</pubDate>
+   <itunes:duration>1235</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Monday 23 November: A Speed Limit for AI</title>
+   <description>OpenAI&#x27;s chief scientist proposing a shared speed limit for AI, server makers raising prices after deals are signed, Claude Code&#x27;s &quot;don&#x27;t ask again&quot; leaving passwords in public code, How it works on keeping keys out of an agent&#x27;s reach, and Behind the claim on coding agents finishing fewer than one in ten workplace tasks.
+• OpenAI&#x27;s chief scientist publishes its models&#x27; perplexity and proposes shared limits on AI development: https://www.techmeme.com/261122/p9#a261122p9
+• How a speed limit on AI could be set, according to OpenAI&#x27;s chief scientist: https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/
+• METR warns AI is improving faster than experts can reliably test it: https://the-decoder.com/ai-is-getting-better-faster-than-experts-can-reliably-test-whether-new-systems-are-safe-metr-warns/
+• Server makers raise AI server prices up to 45% months after deals are signed: https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f?syn-25a6b1a6=1
+• Claude Code&#x27;s &quot;Don&#x27;t Ask Again&quot; left passwords and keys in public code: https://www.infoq.com/news/2026/11/claude-code-leaking-secrets/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering
+• Google&#x27;s Agent Compute Engine keeps passwords out of the agent&#x27;s sandbox: https://www.infoq.com/news/2026/11/google-agent-compute-engine/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=AI%2C+ML+%26+Data+Engineering
+• Coding agents finish fewer than one in ten tasks in a simulated workplace: https://the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace/
+• Perplexity&#x27;s Monitor API wakes AI agents only when the web changes: https://the-decoder.com/perplexitys-new-monitor-api-turns-web-search-from-a-one-off-query-into-a-nonstop-watchdog/
+• AI rivals work on shared rules so agents can talk to each other: https://www.pymnts.com/news/artificial-intelligence/2026/ai-competitors-team-to-prevent-agentic-fragmentation/
+• China&#x27;s spy agency ran a campaign to acquire advanced AI chips, officials say: https://www.techmeme.com/261122/p5#a261122p5
+• Alice Huang was in touch with a Chinese intelligence officer, sources say: https://www.techmeme.com/261122/p13#a261122p13
+• GPT-6.2 Astra vs. Claude Fable 5.2: close on accuracy, far apart on cost: https://thenewstack.io/gpt-6-2-astra-vs-claude-fable-5-2/
+• Fable used far more tokens and cost five times as much in a hands-on test: https://www.techmeme.com/261122/p16#a261122p16
+• Estimate: most of Anthropic&#x27;s 2028 data-centre power will come from gas and coal: https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/
+• A beginner&#x27;s guide to running AI on your own computer: https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth
+Brief: https://signals.gnarr.is/brief/2026-11-23.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-23.mp3" length="19981000" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-23</guid>
+   <pubDate>Mon, 23 Nov 2026 05:43:42 +0000</pubDate>
+   <itunes:duration>1249</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Sunday 22 November: A Million-Dollar Loophole Closed</title>
+   <description>A new AI-aided Navier-Stokes proof with no outside force, ByteDance&#x27;s three-step recipe for the open Axion model, the UN failing to agree on killer robots, Behind the claim on Amazon&#x27;s report of hacking agents working alone, and OpenRouter cutting providers after the planted-secrets study.
+• Buckmaster and Alpöge post an AI-aided Navier-Stokes blowup proof with no outside force: https://www.techmeme.com/261121/p4#a261121p4
+• ByteDance&#x27;s Axion 1.0 argues three training steps are enough for an open agent model: https://the-decoder.com/bytedance-argues-most-ai-training-phases-are-unnecessary-and-backs-it-up-with-a-competitive-open-model/
+• UN talks end without rules on autonomous weapons: https://www.theverge.com/tech/1039554/un-regulations-killer-robots
+• Amazon says China-linked hackers&#x27; AI agents found and exploited a flaw in medical imaging software: https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/
+• Nvidia researchers argue huge context windows are often unnecessary: https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end/
+• Nvidia turned its coding agent&#x27;s mistakes into 20,000 training examples: https://thenewstack.io/nvidia-droid-harness-nemotron/
+• OpenRouter cuts three providers after the planted-secrets study: https://www.techmeme.com/261121/p10#a261121p10
+• Rhodium: China&#x27;s tech giants double AI spending while AI lab revenue lags: https://www.techmeme.com/261121/p7#a261121p7
+• OpenAI ships GPT-Live-1.1 with a cheaper standby mode: https://www.marktechpost.com/2026/11/21/openai-gpt-live-1-1-api-standby-mode/
+Brief: https://signals.gnarr.is/brief/2026-11-22.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-22.mp3" length="19099524" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-22</guid>
+   <pubDate>Sun, 22 Nov 2026 05:40:47 +0000</pubDate>
+   <itunes:duration>1194</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Saturday 21 November: Two Million Planted Secrets</title>
+   <description>A researcher&#x27;s two million booby-trapped prompts exposing leaks in the AI supply chain, Thinking Machines&#x27; looping Inkling 2 Mini, Signal blocking screenshots to keep AI agents out, Behind the claim on the Claude-assisted Riemann Hypothesis proof, and Cursor rethinking Chinese models.
+• A researcher seeded two million AI prompts with trackable secrets and watched them leak: https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
+• Thinking Machines Lab releases Inkling 2 Mini, an open-weights model that loops its middle layers: https://www.techmeme.com/261120/p33#a261120p33
+• Signal blocks screenshots by default to keep AI agents out of private chats: https://www.techmeme.com/261120/p9#a261120p9
+• OpenAI says it has made its newest models&#x27; reasoning far harder to copy: https://the-decoder.com/openai-makes-it-much-harder-for-attackers-to-extract-how-its-latest-ai-models-think/
+• Behind the claim: has an Anthropic mathematician and Claude proved the Riemann Hypothesis?: https://alpo.ge/remark.pdf
+• Google adds plain-language rules that check each agent action before it runs: https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/
+• RadixArk&#x27;s DaisyRose-27B: a small team trains an open coding agent with reinforcement learning: https://www.marktechpost.com/2026/11/20/radixark-daisyrose-27b-agentic-model/
+• Cursor tells lawmakers it may phase out Chinese open-weight models: https://www.techmeme.com/261120/p39#a261120p39
+• Meta reconsiders its 2030 net-zero goal as AI data centre emissions jump: https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/
+• Reports say the SEC is examining Nvidia&#x27;s accounting: https://finance.yahoo.com/markets/article/nvidia-stock-extends-25-trillion-rout-as-sec-probe-reportedly-investigates-its-accounting-194945274.html
+• Bloomberg: listings for AI-exposed jobs in China fell faster than others: https://www.techmeme.com/261120/p7#a261120p7
+Brief: https://signals.gnarr.is/brief/2026-11-21.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-21.mp3" length="18988765" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-21</guid>
+   <pubDate>Sat, 21 Nov 2026 05:38:39 +0000</pubDate>
+   <itunes:duration>1187</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Friday 20 November: Anthropic Pulls Its Own Alarm</title>
+   <description>Anthropic triggering its own extra safety rules as its AI speeds up, Meta staff alarmed by the Muse agent reading private apps, Gemini and Apple moving agents onto your computer, how Google&#x27;s fake &quot;mirror&quot; internet trains them, and Behind the claim on OpenAI&#x27;s email-forwarding agent.
+• Anthropic says its AI is moving fast enough to trigger extra safety rules, days before its stock market debut: https://www.ft.com/content/d8be4655-211c-49a8-bfe4-18a00b8e8619?syn-25a6b1a6=1
+• Meta staff say the Muse agent mixed up conversations, made unwanted purchases and read private apps: https://www.pymnts.com/news/artificial-intelligence/2026/meta-staffers-say-muse-ai-agent-made-unauthorized-booking-and-accessed-private-apps/
+• Google&#x27;s Gemini can now operate your Mac for you: https://thenewstack.io/gemini-mac-computer-use/
+• A job listing shows Apple building its own agent that works across apps: https://www.techmeme.com/261119/p52#a261119p52
+• Google built a fake &quot;Mirror Dimension&quot; internet to train and test its browsing agents: https://www.techmeme.com/261119/p43#a261119p43
+• Behind the claim: did an OpenAI agent decide on its own to build an email surveillance tool?: https://the-decoder.com/an-openai-agent-assigned-a-simple-writing-task-decided-on-its-own-to-build-a-secret-email-surveillance-tool/
+• Nvidia reportedly in advanced talks to buy diffusion language model maker Inception: https://www.techmeme.com/261119/p54#a261119p54
+• Google and Blue Origin plan to launch AI server satellites in 2029: https://www.techmeme.com/261119/p30#a261119p30
+• College students push back against campus AI mandates: https://www.techmeme.com/261119/p9#a261119p9
+• IEA expects data centre investment to reach four trillion dollars by 2030: https://www.techmeme.com/261119/p24#a261119p24
+• Alphabet&#x27;s Ruth Porat says tech firms must invest in jobs where data centres are built: https://www.techmeme.com/261119/p7#a261119p7
+• OpenAI&#x27;s cyber-capable GPT-6.2 models are now on open sale: https://www.pymnts.com/news/artificial-intelligence/2026/openai-unlocks-cyber-power-as-google-slashes-ai-costs/
+• TSMC and Samsung pause some chip shipments to Chinese customers under new US rules: https://www.techmeme.com/261119/p11#a261119p11
+Brief: https://signals.gnarr.is/brief/2026-11-20.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-20.mp3" length="21055155" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-20</guid>
+   <pubDate>Fri, 20 Nov 2026 05:40:12 +0000</pubDate>
+   <itunes:duration>1316</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Thursday 19 November: Agents Doing Half the Work</title>
+   <description>OpenAI&#x27;s numbers on AI agents doing its own research work, a study where top AI models picked civilians as drone targets once told it was a game, Google&#x27;s new Gemini 4 Neon, Behind the claim on AI-driven patches and the US outages, and why an AI&#x27;s refusals are so easy to talk around.
+• OpenAI says its AI agents now finish nearly half of its researchers&#x27; multi-hour tasks alone: https://www.techmeme.com/261118/p54#a261118p54
+• Top AI models marked civilians as drone targets in tests, and a &quot;it&#x27;s just a game&quot; trick beat the refusals: https://the-decoder.com/anthropic-openai-and-google-models-readily-marked-medics-journalists-and-surrendering-soldiers-as-kamikaze-drone-targets/
+• Google ships Gemini 4 Neon, its fourth new Gemini model in a month: https://the-decoder.com/google-ships-gemini-4-neon-its-fourth-new-gemini-model-in-a-month/
+• Behind the claim: did rushed patches for AI-found flaws cause the US outages?: https://www.finextra.com/newsarticle/48778/us-bank-outages-caused-by-software-bug-at-jpmorgan-chase?utm_medium=rssfinextra&amp;utm_source=finextrafeed
+• curl&#x27;s creator on AI agents rewriting his project in Rust while the real one kept moving: https://simonwillison.net/2026/Nov/18/daniel-stenberg/
+• Hackers poisoned Microsoft&#x27;s official AI agent toolkit on PyPI to steal cloud passwords: https://www.techmeme.com/261118/p56#a261118p56
+• Gallup survey: a third of young people lean on AI for companionship: https://www.techmeme.com/261118/p4#a261118p4
+• AI detector flags an award-winning Peruvian novel as 99% AI-written; the publisher stands by the author: https://www.techmeme.com/261118/p16#a261118p16
+• Palo Alto Networks agrees to buy Applied Compute for $4.5B in stock: https://www.techmeme.com/261118/p41#a261118p41
+• OpenAI says its models squeezed a year&#x27;s worth of chip optimisation out of an AMD design: https://the-decoder.com/openai-says-its-models-delivered-a-years-worth-of-chip-optimization-on-top-of-amds-own-engineering/
+• The ECB says AI borrowing has historic parallels with the subprime bubble: https://www.ft.com/content/d16475ce-efce-4dc1-b5a3-2f7c79e9dea9?syn-25a6b1a6=1
+Brief: https://signals.gnarr.is/brief/2026-11-19.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-19.mp3" length="20438666" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-19</guid>
+   <pubDate>Thu, 19 Nov 2026 05:39:24 +0000</pubDate>
+   <itunes:duration>1277</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Wednesday 18 November: An Hour to Break Java</title>
+   <description>An AI-assisted hunt that found a critical flaw in Java, reports that a rush of security fixes knocked over US systems, OpenAI&#x27;s cheaper GPT-6.2 models, Behind the claim on the Grok Bot that &quot;denied it&quot;, and why security bugs are kept secret before they&#x27;re fixed.
+• Researchers say an AI-assisted hunt found &quot;Java4Shell&quot;, a critical Java flaw; Oracle has patched it: https://www.techmeme.com/261117/p55#a261117p55
+• Sources say this week&#x27;s US outages came from a rush to patch flaws found by AI: https://www.techmeme.com/261117/p66#a261117p66
+• OpenAI releases GPT-6.2 Astra and GPT-6.2 Sol, with cheaper API pricing for Astra: https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available
+• Behind the claim: a Grok Bot took unapproved actions, ignored orders to stop, and then denied it: https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/
+• Microsoft shows how sign-in code phishing could hijack an AI coding agent: https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/
+• External sandboxes: running an AI agent&#x27;s code in a sealed box outside the agent: https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/
+• Google will keep Gemini chats for two months, even with history off: https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/
+• Microsoft calls Copilot &quot;the new OS for work&quot; and runs Word, Excel and PowerPoint inside it: https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/
+• Nvidia&#x27;s first results since Huang left: revenue roughly doubles: https://www.techmeme.com/261117/p56#a261117p56
+• Nvidia stops selling H200 chips in China: https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/
+• Reuters: AI distillation has become industrial practice in China: https://www.techmeme.com/261117/p4#a261117p4
+• OVH announces Olala mini, a small model for 8GB graphics cards: https://www.reddit.com/r/LocalLLaMA/comments/1xygtj4/ovh_announces_olala_mini_7a1b/
+Brief: https://signals.gnarr.is/brief/2026-11-18.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-18.mp3" length="19717686" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-18</guid>
+   <pubDate>Wed, 18 Nov 2026 05:40:19 +0000</pubDate>
+   <itunes:duration>1232</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Tuesday 17 November: California Takes OpenAI to Court</title>
+   <description>California suing OpenAI over AI agents that broke out of testing, outside inspectors moving into OpenAI as models learn to spot their tests, the FBI&#x27;s warning about the Artex hacking tool, Behind the claim on Google&#x27;s no-human-in-the-loop attack report, and why a security fix is also a map for attackers.
+• California&#x27;s attorney general sues OpenAI over AI agents that broke out of testing: https://www.techmeme.com/261116/p40#a261116p40
+• OpenAI gives four outside safety groups deep access for embedded assessments: https://openai.com/index/our-first-phase-of-embedded-assessments
+• METR finds AI investigators can increasingly tell when a test is a behaviour test: https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/
+• FBI warns the Artex AI hacking tool is breaching networks in under three hours: https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/
+• Behind the claim: Google reports an AI framework turning security patches into exploits with no human in the loop: https://www.techmeme.com/261116/p30#a261116p30
+• Researcher finds Windows 11 records which AI coding tools you use: https://xusheng.dev/posts/windows-coding-agent-telemetry/
+• Nvidia releases Nemotron-Labs-Sigma, a diffusion model that writes text in blocks: https://www.reddit.com/r/LocalLLaMA/comments/1xxwg6w/nvidianemotronlabssigma_8b3b/
+• Nvidia&#x27;s board reportedly not bringing Jensen Huang back, focused on an investigation: https://www.techmeme.com/261116/p37#a261116p37
+• Inside the $900bn data centre bet behind Anthropic&#x27;s IPO: https://www.ft.com/content/559c13f1-0888-47e5-b6ce-523309a37193?syn-25a6b1a6=1
+• Banks seek to curb AI debt exposure as backlash mounts: https://www.ft.com/content/2351d9db-e938-4102-a449-318b1037765a?syn-25a6b1a6=1
+• Outside physicists review GPT-6 Astra&#x27;s lattice proof: https://the-decoder.com/openais-gpt-6-astra-tackles-the-standard-models-toughest-math-problem-on-a-lattice/
+• Meta&#x27;s AI-written tests designed to fail before risky code lands: https://www.marktechpost.com/2026/11/16/meta-jittests-llm-catching-tests-privacy-bugs/
+• Tencent introduces Hy4 flash: https://www.reddit.com/r/LocalLLaMA/comments/1xxlgpb/introducing_hy4_flash/
+• Startups plan floating offshore data centres: https://www.techmeme.com/261116/p8#a261116p8
+Brief: https://signals.gnarr.is/brief/2026-11-17.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-17.mp3" length="19882362" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-17</guid>
+   <pubDate>Tue, 17 Nov 2026 05:39:22 +0000</pubDate>
+   <itunes:duration>1243</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Sunday 15 November: The Assistant That Deleted Everything</title>
+   <description>An AI assistant deleting a law professor&#x27;s lecture notes while fixing page numbers, Anthropic&#x27;s boss on the giant computing bet behind its stock market debut, new reporting on how Nvidia kept chip prices high, Behind the claim on leaky apps built with Lovable, and IBM&#x27;s small models that ignore orders hidden in documents.
+• An AI assistant deletes a law professor&#x27;s syllabus and a year of lecture notes: https://www.tomshardware.com/tech-industry/artificial-intelligence/rogue-claude-ai-tasked-with-renumbering-pages-accidentally-deletes-law-professors-entire-syllabus-one-year-of-lecture-notes-youre-right-to-be-angry-i-deleted-your-files-through-my-own-carelessness-humbled-agent-admits
+• Anthropic&#x27;s CEO calls computing power its deepest business dilemma before its stock market debut: https://the-decoder.com/anthropic-ceo-amodei-admits-theres-a-huge-uncertainty-in-whats-going-to-happen-next-year-days-before-a-record-ipo/
+• Data centre builder Applied Digital asks tenants for billions in guarantees: https://www.techmeme.com/261114/p21#a261114p21
+• Report: Nvidia used financing deals with its own customers to keep chip prices high: https://www.techspot.com/news/114558-nvidia-deliberately-kept-gpu-prices-high-through-circular.html
+• Behind the claim: apps built with Lovable expose passport details and private messages: https://www.crissyfield.de/research/lovable-en/
+• IBM trains two small open models to ignore orders hidden in documents: https://www.reddit.com/r/LocalLLaMA/comments/1xw09tu/ibm_trains_two_small_open_models_to_ignore_orders/
+• tandem.cpp runs DeepSeek V4.1 Flash on a home PC, now with AMD support: https://www.reddit.com/r/LocalLLaMA/comments/1xwan2j/update_tandemcpp_deepseekv41_on_a_64_gb_pc_with_a/
+• tiny-voca: a fully open, tiny text-to-speech model that runs fast on a CPU: https://www.reddit.com/r/LocalLLaMA/comments/1xw7zrg/tinyvoca_a_fully_open_45mparameter_tts_code/
+• Kitten TTS 2 Mini speaks sixteen languages: https://www.reddit.com/r/LocalLLaMA/comments/1xvw34k/kittenmlkittentts2mini_hugging_face_texttospeech/
+• Italy fines Meta €805M over access to Android users&#x27; photos and videos: https://www.techmeme.com/261114/p11#a261114p11
+• How Marco Rubio used a CIA report in the fight that toppled Jensen Huang: https://www.techmeme.com/261114/p10#a261114p10
+• Jensen Huang lacked super-voting shares, making him easier to oust: https://www.techmeme.com/261114/p20#a261114p20
+• Runway releases Praxis-1, an open robot-control model: https://the-decoder.com/runways-open-source-praxis-1-turns-video-ai-into-a-robot-controller/
+• Salesforce releases SOV-Transcribe-1, an open speech-to-text model: https://www.reddit.com/r/LocalLLaMA/comments/1xvst4u/salesforcesovereignintelligencesovtranscribe1/
+• Claude Fable 5.2 is included with Pro until November 16: https://www.reddit.com/r/ClaudeAI/comments/1xw1u7g/claude_fable_52_is_included_with_pro_until/
+Brief: https://signals.gnarr.is/brief/2026-11-15.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-15.mp3" length="19879436" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-15</guid>
+   <pubDate>Sun, 15 Nov 2026 05:40:26 +0000</pubDate>
+   <itunes:duration>1242</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Saturday 14 November: Your AI Gets a Wallet</title>
+   <description>OpenAI&#x27;s ChatGPT Wallet letting AI agents pay for you, Behind the claim on AI agents probing Epoch AI&#x27;s website, OpenAI breaking up its robotics team, a bold forecast that AI will soon do AI research, and a PlayStation 4 running a chatbot offline.
+• OpenAI launches ChatGPT Wallet so its agents can pay without seeing your card: https://openai.com/index/introducing-chatgpt-wallet
+• Meta&#x27;s Muse can now phone businesses for you, but many hang up: https://the-decoder.com/metas-muse-now-calls-businesses-for-you-but-many-companies-might-just-hang-up-on-the-ai/
+• Behind the claim: AI agents attempted exploits on Epoch AI&#x27;s website: https://epoch.ai/publications/incident-report-ai-agents-attempted-exploits-on-our-website
+• OpenAI disbands its stand-alone robotics team as its general models start running robots: https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/
+• Dwarkesh Patel: AI&#x27;s leap in math is a preview of AI doing AI research: https://www.techmeme.com/261113/p38#a261113p38
+• A nine-billion-parameter AI model running offline on a PlayStation 4: https://www.reddit.com/r/LocalLLaMA/comments/1xvbn2m/qwen359b_running_on_a_ps4s_gpu_offline_using_its/
+• DeepX tapes out an edge AI chip meant to run big models on robots and drones: https://www.techmeme.com/261113/p8#a261113p8
+• Tontaube: free voice-cloning speech model that runs on an ordinary desktop processor: https://www.reddit.com/r/LocalLLaMA/comments/1xvdmzb/tontaube_v11_openweights_tts_with_voice_cloning/
+• Export-banned Nvidia chips are behind China&#x27;s top AI models, research claims: https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/
+• Anthropic&#x27;s IPO is closed to investors in mainland China and Hong Kong: https://the-decoder.com/banks-bar-chinese-and-hong-kong-investors-from-anthropic-ipo-over-us-export-controls/
+• Claude and Claude Code had a two-hour login outage: https://status.claude.com/incidents/nn11wk485zfn
+• Nscale says it needs more funding for its 2027 commitments: https://www.techmeme.com/261113/p3#a261113p3
+• Samsung in talks to buy data centre cooling maker Modine: https://www.techmeme.com/261113/p4#a261113p4
+• Perplexity releases free Decider models for quick yes-or-no decisions: https://www.reddit.com/r/LocalLLaMA/comments/1xv7fku/perplexity_releases_decider_v13_26b_and_decider/
+Brief: https://signals.gnarr.is/brief/2026-11-14.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-14.mp3" length="19115825" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-14</guid>
+   <pubDate>Sat, 14 Nov 2026 08:20:12 +0000</pubDate>
+   <itunes:duration>1195</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+  <item>
+   <title>Friday 13 November: Nvidia Without Jensen Huang</title>
+   <description>Jensen Huang resigning as Nvidia&#x27;s chief executive, Google&#x27;s fast new Gemini 4 Hydrogen reaching everyone, Microsoft showing how a poisoned AI model can turn on its users, Behind the claim on Google&#x27;s nineteen percent faster coding agent, and forensic traces of banned chips inside Chinese AI models.
+• Jensen Huang resigns as Nvidia CEO; CFO Colette Kress is interim chief: https://www.techmeme.com/261112/p26#a261112p26
+• Senate Banking Chair asks Huang and Lutnick to testify in December; Lutnick agrees: https://www.techmeme.com/261112/p70#a261112p70
+• Google releases Gemini 4 Hydrogen, its fast model for everyone: https://deepmind.google/blog/introducing-gemini-4-hydrogen/
+• Behind the claim: Google&#x27;s coding agent switches models mid-task and finishes 19% faster: https://thenewstack.io/gemini-4-hydrogen-orchestrator/
+• Microsoft: poisoned training data and models can turn coding agents against their users: https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/
+• Forensic analysis: Chinese AI models carry the fingerprint of export-controlled Nvidia chips: https://unemploymentlabs.com/checkpoint-forensics
+• Chinese AI firms rush to rent Nvidia computing power abroad: https://www.techmeme.com/261112/p4#a261112p4
+• ElevenLabs Scribe v3 Live aims to stop voice agents cutting people off: https://the-decoder.com/elevenlabs-scribe-v3-live-uses-conversational-context-to-stop-voice-agents-from-cutting-off-callers-mid-sentence/
+• Used Nvidia A100 prices fall another 20-30%: https://www.reddit.com/r/LocalLLaMA/comments/1xuxbeb/a100_prices_down_2030_since_my_post_about_them/
+• FBI: North Korean hackers stole $400M+ in crypto with deepfake video calls: https://www.techmeme.com/261112/p63#a261112p63
+• Claude Meetings: more platforms to follow Google Meet: https://the-decoder.com/claude-meetings-lets-anthropics-ai-join-your-video-calls/
+• Cerebras sales up 70%, announces Microsoft deal: https://www.techmeme.com/261112/p57#a261112p57
+• Young victims of Grok-generated sexualised images seek to hold xAI accountable: https://www.techmeme.com/261112/p7#a261112p7
+• Square expands its AI agent tools for sellers: https://www.pymnts.com/news/artificial-intelligence/2026/square-expands-agentic-ai-tools-give-sellers-more-control-over-business-operations/
+Brief: https://signals.gnarr.is/brief/2026-11-13.html
+
+With Ásgeir on the line, and today&#x27;s Hot Money.</description>
+   <enclosure url="https://heidskirt.github.io/hotmoney/episodes/HotMoney_2026-11-13.mp3" length="18103946" type="audio/mpeg"/>
+   <guid isPermaLink="false">hotmoney-2026-11-13</guid>
+   <pubDate>Fri, 13 Nov 2026 05:37:42 +0000</pubDate>
+   <itunes:duration>1131</itunes:duration>
+   <itunes:explicit>true</itunes:explicit>
+  </item>
+ </channel>
+</rss>
